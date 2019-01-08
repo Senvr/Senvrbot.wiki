@@ -12,6 +12,7 @@ It gives no message, just joins, plays and leaves.
 
 
 ![](https://i.imgur.com/ra6zzaX.png)
+
 3. **ping**
 Sends a response message
 
