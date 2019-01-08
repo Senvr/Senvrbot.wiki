@@ -1,1 +1,5 @@
-Welcome to the Senvrbot wiki!
+This tells you all the commands and what they do, how to do it, and examples.
+Mind my shitty discord theme.
+
+
+Note: This is only for main. Commands in unstable may be modified or outright removed on a dime. I don't update it enough, cause i'm a dumbass.
