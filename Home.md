@@ -6,3 +6,4 @@ Note: This is only for main. Commands in unstable may be modified or outright re
 Pages of interest:
 * [Commands](https://github.com/Senvr/Senvrbot/wiki/Commands)
 * [Information](https://github.com/Senvr/Senvrbot/wiki/Information)
+* [Source code](https://github.com/Senvr/Senvrbot)
