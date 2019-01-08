@@ -9,6 +9,8 @@ Gives the current bot process's pid.
 2. **play**
 Joins the message author's voice-chat, and plays a random audio file from audio/ directory.
 It gives no message, just joins, plays and leaves.
+
+
 ![](https://i.imgur.com/ra6zzaX.png)
 3. **ping**
 Sends a response message
