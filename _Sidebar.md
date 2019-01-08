@@ -1,3 +1,3 @@
-[Home](https://github.com/Senvr/Senvrbot/wiki/Home)
+## [Wiki Home](https://github.com/Senvr/Senvrbot/wiki)
 
-[Source code](https://github.com/Senvr/Senvrbot)
+## [Source Code](https://github.com/Senvr/Senvrbot)
