@@ -4,6 +4,7 @@
 
 1. **pid**
 Gives the current bot process's pid. 
+
 ![example-pid](https://i.imgur.com/YknkIjV.png)
 
 2. **play**
@@ -15,11 +16,13 @@ It gives no message, just joins, plays and leaves.
 
 3. **ping**
 Sends a response message
+
 ![](https://i.imgur.com/ra6zzaX.png)
 
 
 4. **cursed_image**
 Literally a copy of $image but it's just cursed images.
+
 ![](https://i.imgur.com/FZ1RF16.png)
 
 
@@ -36,6 +39,7 @@ No output
 
 7. **resetUserData**
 SUDO: I'm probably going to get rid of this, but this wipes all user data. 
+
 ![](https://i.imgur.com/oGlQRlB.png)
 
 
