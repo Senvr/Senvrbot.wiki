@@ -1,3 +1,4 @@
+# Note: Probably at its end at this point
 This tells you all the commands and what they do, how to do it, and examples.
 Mind my shitty discord theme.
 
